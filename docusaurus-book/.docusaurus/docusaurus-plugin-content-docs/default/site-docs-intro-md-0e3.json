@@ -1,0 +1,19 @@
+{
+  "id": "intro",
+  "title": "Welcome to the Physical AI & Humanoid Robotics Book!",
+  "description": "This is the introductory page for your new Docusaurus-powered textbook. You can start editing this file to create your course content.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/book-project/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar"
+}

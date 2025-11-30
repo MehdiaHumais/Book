@@ -1,0 +1,39 @@
+name: Deploy Docusaurus to GitHub Pages
+
+on:
+  push:
+    branches:
+      - master # Or your main branch
+
+jobs:
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+        with:
+          # "ssh-key" or "token" is recommended.
+          # <https://github.com/peaceiris/actions-gh-pages/issues/508>
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: cd docusaurus-book && npm install
+
+      - name: Build Docusaurus website
+        run: cd docusaurus-book && npm run build
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docusaurus-book/build
+          # Default branch is gh-pages for GitHub Pages
+          # You may need to change this if your GitHub Pages branch is different
+          # For user or organization sites, it's typically 'main' or 'master'
+          # For project sites, it's typically 'gh-pages'
+          # This is configured in docusaurus.config.js as `deploymentBranch: 'gh-pages'`

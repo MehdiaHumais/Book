@@ -1,0 +1,93 @@
+{
+  "/book-project/__docusaurus/debug-4f7": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    }
+  },
+  "/book-project/__docusaurus/debug/config-451": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    }
+  },
+  "/book-project/__docusaurus/debug/content-d20": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    },
+    "__props": "__props---book-project-docusaurus-debug-content-6-a-8-e74"
+  },
+  "/book-project/__docusaurus/debug/globalData-721": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    }
+  },
+  "/book-project/__docusaurus/debug/metadata-521": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    }
+  },
+  "/book-project/__docusaurus/debug/registry-e2a": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    }
+  },
+  "/book-project/__docusaurus/debug/routes-10f": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---book-project-docusaurus-debugb-38-961"
+    }
+  },
+  "/book-project/blog-800": {
+    "__comp": "__comp---theme-blog-list-pagea-6-a-7ba",
+    "__context": {
+      "plugin": "plugin---book-project-blog-369-884"
+    },
+    "sidebar": "sidebar---book-project-blog-814-2d1",
+    "items": [
+      {
+        "content": "content---book-project-bloga-42-6cf"
+      }
+    ],
+    "__props": "__props---book-project-bloge-21-8ae"
+  },
+  "/book-project/blog/-e8a": {
+    "__comp": "__comp---theme-blog-post-pageccc-cab",
+    "__context": {
+      "data": {
+        "blogMetadata": "blogMetadata---book-project-blog-ace-29a"
+      },
+      "plugin": "plugin---book-project-blog-369-884"
+    },
+    "sidebar": "sidebar---book-project-blog-814-2d1",
+    "content": "content---book-project-blog-dc-0-7c6"
+  },
+  "/book-project/blog/archive-fd1": {
+    "__comp": "__comp---theme-blog-archive-page-9-e-4-1d8",
+    "__context": {
+      "plugin": "plugin---book-project-blog-369-884"
+    },
+    "__props": "__props---book-project-blog-archivefd-2-3c1"
+  },
+  "/book-project/docs-3df": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---book-project-docsaba-5d0"
+    }
+  },
+  "/book-project/docs-f77": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---book-project-docs-1-fd-233"
+  },
+  "/book-project/docs-3d0": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/book-project/docs/intro-0ff": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---book-project-docs-intro-0-e-3-403"
+  }
+}
